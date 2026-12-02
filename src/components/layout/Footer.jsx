@@ -105,13 +105,13 @@ const Footer = () => {
                   <p className="text-white/90 font-medium">+91 12345 67890</p>
                 </div>
               </a>
-              <a href="mailto:chemical@sanjivani.coop" className="flex items-center gap-3 group">
+              <a href="mailto:contact@sanjivaniedge.com" className="flex items-center gap-3 group">
                 <div className="w-9 h-9 rounded-lg bg-white/5 group-hover:bg-industrial-green/80 flex items-center justify-center shrink-0 text-white/70 group-hover:text-white transition-all duration-300">
                   <Mail size={16} />
                 </div>
                 <div className="text-sm">
                   <p className="text-white/45 text-[11px] uppercase tracking-wider mb-0.5">Email</p>
-                  <p className="text-white/90 font-medium">chemical@sanjivani.coop</p>
+                  <p className="text-white/90 font-medium">contact@sanjivaniedge.com</p>
                 </div>
               </a>
             </div>

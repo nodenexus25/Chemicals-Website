@@ -175,7 +175,7 @@ const Programs = () => {
               </p>
               <div className="space-y-4 p-5 md:p-6 rounded-3xl bg-white border border-neutral-light shadow-card">
                 {[
-                  { k: 'Strategy Desk', v: 'strategy@sanjivani.coop' },
+                  { k: 'Strategy Desk', v: 'contact@sanjivaniedge.com' },
                   { k: 'R&D Office', v: '+91 12345 67890 Ext. 4' },
                   { k: 'Response SLA', v: 'Within 48 hours' },
                 ].map((x, i) => (

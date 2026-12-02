@@ -116,13 +116,13 @@ const Contact = () => {
                   </div>
                 </a>
 
-                <a href="mailto:chemical@sanjivani.coop" className="group flex items-center gap-4 p-5 rounded-2xl bg-white border border-neutral-light hover:border-industrial-green/30 hover:shadow-card transition-all duration-300">
+                <a href="mailto:contact@sanjivaniedge.com" className="group flex items-center gap-4 p-5 rounded-2xl bg-white border border-neutral-light hover:border-industrial-green/30 hover:shadow-card transition-all duration-300">
                   <div className="w-11 h-11 rounded-xl bg-steel-blue/10 flex items-center justify-center text-steel-blue group-hover:bg-steel-blue group-hover:text-white transition-all duration-300 shrink-0">
                     <Mail size={19} strokeWidth={2.1} />
                   </div>
                   <div>
                     <p className="text-[11px] uppercase tracking-[0.18em] font-bold text-neutral-dark/40 mb-0.5">Email Sales</p>
-                    <p className="text-lg font-bold tracking-tight text-neutral-dark">chemical@sanjivani.coop</p>
+                    <p className="text-lg font-bold tracking-tight text-neutral-dark">contact@sanjivaniedge.com</p>
                   </div>
                 </a>
 

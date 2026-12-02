@@ -39,7 +39,7 @@ const Home = () => {
               </p>
               <div className="space-y-4 p-5 md:p-6 rounded-3xl bg-white border border-neutral-light shadow-card">
                 {[
-                  { k: 'Email', v: 'chemical@sanjivani.coop' },
+                  { k: 'Email', v: 'contact@sanjivaniedge.com' },
                   { k: 'Phone', v: '+91 12345 67890' },
                   { k: 'Business Hours', v: 'Mon–Sat · 9 AM – 6 PM IST' },
                 ].map((x, i) => (

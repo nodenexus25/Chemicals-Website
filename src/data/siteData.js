@@ -28,13 +28,13 @@ export const contactInfo = {
     name: 'Sanjivani Chemical Division — Plant & Works',
     address: 'Sanjivani Sahakari Sakhar Karkhana Ltd., Shingnapur, Tal. Kopargaon, Dist. Ahmednagar, Maharashtra 423605',
     phone: ['+91 12345 67890'],
-    email: ['chemical@sanjivani.coop'],
+    email: ['contact@sanjivaniedge.com'],
     workingHours: 'Mon–Sat · 9 AM – 6 PM IST (Plant Ops: 24×7 · 365 days)',
   },
   secondaryOffice: {
     name: 'Sanjivani Group Corporate',
     phone: ['+91 12345 67890'],
-    email: ['info@sanjivanigroup.com'],
+    email: ['contact@sanjivaniedge.com'],
     officer: 'Group HQ — Shingnapur, Kopargaon',
   },
   logistics: {
